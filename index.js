@@ -11,7 +11,7 @@ require ('dotenv').config();
 //config DB
 require('./config/db');
 
-const server = http.createServer((req,res)=>res.end('Funciona Ok'))
+const server = http.createServer((req,res)=>res.end('hola Ok'))
 
 const PORT = process.env.PORT || 3000;
 server.listen (PORT);
